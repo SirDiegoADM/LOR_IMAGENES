@@ -336,6 +336,14 @@
     "consejos": "<h3> Potencia de Jonia y Seguridad en el Meta</h3>\n<p>Lillia es ampliamente considerada una de las campeonas más fuertes de Jonia, capaz de superar el contenido más difícil incluso con solo 3 estrellas. Su capacidad para controlar totalmente la mesa mediante golpes repetidos y efectos de Dormir la convierte en una opción extremadamente segura.</p>\n\n<h3> El Bucle de Sueño</h3>\n<p>El motor principal de Lillia consiste en ponerse a dormir a sí misma usando su hechizo o unidades de apoyo. Al dormir, se convierte en un Hito. Cuando la cuenta regresiva del Hito termina, vuelve a ser invocada, activando de nuevo las reliquias de \"Al invocar\". Guarda cualquier Lillia que obtengas en la mano ya que quieres tener al menos 2 Lillias en el campo para maximizar su potencial.</p>\n\n<h3> Advertencia contra el Modificador \"Mortal\"</h3>\n<p>Ten mucho cuidado al usar efectos de Sueño en unidades enemigas en aventuras con el modificador Mortal. Cuando un enemigo despierta, técnicamente es invocado de nuevo, lo que puede causar que el modificador Mortal u otras mejoras de \"Al invocar\" se activen otra vez, haciéndolos significativamente más fuertes. En estos casos, prioriza matar a las unidades con los golpes de la <b>Espada del Acechador</b> en lugar de dormirlas.</p>\n\n<h3> Sinergias adicionales</h3>\n<p>Cualquier unidad que obtenga estadísticas mejoradas para una ronda es un buen objetivo para el sueño, para que pueda mantener esas estadísticas en el siguiente turno. Obtener cualquier poder que invoque una unidad al inicio de la partida puede ayudar a acelerar a Lillia temprano. Siempre que tengas un par de <b>Espadas del Acechador</b> equipadas y no tengas la 4ª estrella de Lillia, puedes limpiar el tablero y terminar la partida con tus grandes estadísticas.</p>"
   },
   {
+    "id": "LISSANDRA",
+    "nombre": "LISSANDRA",
+    "titulo": "",
+    "estilo": "",
+    "dificultad": "",
+    "consejos": ""
+  },
+  {
     "id": "LUX",
     "nombre": "LUX",
     "titulo": "La Dama Luminosa",
@@ -646,6 +654,14 @@
     "estilo": "COMBO.webp",
     "dificultad": "DIFICIL.webp",
     "consejos": "<h3> Escalado de Poder y Dominio de Piltóver</h3>\n<p>Viktor es ampliamente considerado el campeón de primer nivel de Piltóver y Zaun. En niveles de estrellas bajos (3 estrellas), puede sentirse lento y dependiente del azar para sobrevivir. Sin embargo, sus poderes de 4 estrellas y, especialmente, el de 6 estrellas, lo transforman en un motor imparable capaz de obtener victorias en la Ronda 1 o 2.</p>\n\n<h3> La Regla de la Copia Creada</h3>\n<p>Al usar <b>Espíritu Resonante</b> con 6 estrellas, es vital jugar la copia creada de Viktor para activar el efecto de duplicación. Revisa cuidadosamente el texto de la carta para encontrar la etiqueta \"Creada por Espíritu resonante\" antes de jugarla. Si tienes el <b>Núcleo Hex Perfecto</b>, y ves el poder <b>producción de falsificaciones</b>, puedes copiar los núcleos hexagonales y obtener muchas más estadísticas si los robas.</p>\n\n<h3> Búsqueda de Palabras Clave e Interacción de Saqueo en 4 Estrellas</h3>\n<p>La supervivencia de Viktor suele depender de obtener Robo de vida. Contra aventuras agresivas, prioriza jugar tantos <b>Núcleos Hex Perfectos</b> como sea posible hasta encontrarlo. El poder de 4 estrellas de Viktor inflige daño al Nexo enemigo cada vez que lanzas un hechizo. Esto significa que cualquier hechizo de coste 0 activa instantáneamente pillaje. No necesitas llevar Disparo de advertencia si tienes cualquier otro hechizo barato en el mazo. Toma cualquier poder que te dé palabras clave para tener más posibilidades de conseguir cosas como Ataque Rápido o Robo de Vida cuando uses el Núcleo Hexagonal.</p>\n\n<h3> Cartas a cortar y cuidado con Lissandra</h3>\n<p>Las cartas que están bien cortar son Jefe de fragua, Babuino-Boom y Montón de Golpes. Los dos últimos son realmente buenos solo con Viktor 6 estrellas. Si tomas a Viktor contra Lissandra y tienes el <b>Duplicador Quimtech</b>, ten en cuenta que los hechizos que juegas contarán como 2 cartas jugadas. Si tienes a Sivir en alguno de tus runs, puedes priorizar poner el Núcleo Hexagonal en ella para dar a toda tu mesa las mismas palabras clave cuando ataque.</p>"
+  },
+  {
+    "id": "VLADIMIR",
+    "nombre": "VLADIMIR",
+    "titulo": "",
+    "estilo": "",
+    "dificultad": "",
+    "consejos": ""
   },
   {
     "id": "VOLIBEAR",
