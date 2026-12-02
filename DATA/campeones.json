@@ -168,6 +168,10 @@
     "clases": "Ionia"
   },
   {
+    "id": "LISSANDRA",
+    "clases": "Freljord"
+  },
+  {
     "id": "LUX",
     "clases": "Demacia"
   },
@@ -322,6 +326,10 @@
   {
     "id": "VIKTOR",
     "clases": "Piltover-Zaun"
+  },
+  {
+    "id": "VLADIMIR",
+    "clases": "Noxus"
   },
   {
     "id": "VOLIBEAR",
