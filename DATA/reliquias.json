@@ -528,6 +528,18 @@
     "recomendados": "ANIVIA, ANNIE, JANNA, JINX, NAMI, NEEKO, NILAH, TALIYAH, VOLIBEAR"
   },
   {
+    "id": "IDOLO-DEL-VIGILANTE",
+    "url": "https://cdn.jsdelivr.net/gh/SirDiegoADM/LOR_IMAGENES@main/RELIQUIAS/Ídolo_del_Vigilante.webp",
+    "rareza": "epica",
+    "recomendados": ""
+  },
+  {
+    "id": "INVITACION-A-LA-CENA",
+    "url": "https://cdn.jsdelivr.net/gh/SirDiegoADM/LOR_IMAGENES@main/RELIQUIAS/Invitación_a_la_Cena.webp",
+    "rareza": "epica",
+    "recomendados": ""
+  },
+  {
     "id": "JURAMENTO-DE-LOS-GUARDIANES",
     "url": "https://cdn.jsdelivr.net/gh/SirDiegoADM/LOR_IMAGENES@main/RELIQUIAS/Juramento_de_los_Guardianes.webp",
     "rareza": "epica",
