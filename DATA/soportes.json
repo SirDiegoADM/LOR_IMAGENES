@@ -987,6 +987,13 @@
     "C": []
   },
   {
+    "principal": "LISSANDRA",
+    "S": [],
+    "A": [],
+    "B": [],
+    "C": []
+  },
+  {
     "principal": "LUX",
     "S": [
       "Jayce"
@@ -1852,6 +1859,13 @@
     "B": [
       "Norra"
     ],
+    "C": []
+  },
+  {
+    "principal": "VLADIMIR",
+    "S": [],
+    "A": [],
+    "B": [],
     "C": []
   },
   {
