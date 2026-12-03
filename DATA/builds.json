@@ -6680,6 +6680,13 @@
   {
     "campeon": "GWEN",
     "r1": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r2": "COSECHA-MALVADA",
+    "r3": "CAPARAZON-DEL-VACIO",
+    "r4": ""
+  },
+  {
+    "campeon": "GWEN",
+    "r1": "APRENDIZ-DE-LAS-SOMBRAS",
     "r2": "MARCA-DE-LOS-KINDRED",
     "r3": "CAPARAZON-DEL-VACIO",
     "r4": ""
@@ -15667,6 +15674,13 @@
   },
   {
     "campeon": "SAMIRA",
+    "r1": "TRAICION-KINKOU",
+    "r2": "NUCLEO-HEX-PERFECTO",
+    "r3": "FULGOR-ARDIENTE",
+    "r4": ""
+  },
+  {
+    "campeon": "SAMIRA",
     "r1": "FORTUNA-ENCONTRADA",
     "r2": "FULGOR-ARDIENTE",
     "r3": "HERENCIA-GUARDIA-DE-LA-CORONA",
@@ -20829,6 +20843,13 @@
     "r1": "NUCLEO-HEX-PERFECTO",
     "r2": "SINFONIA-DE-LA-TEJEHECHIZOS",
     "r3": "POLVORA-CARGADA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "EXPERIMENTOS-CRUELES",
+    "r2": "PLACA-DEL-CENTINELA",
+    "r3": "ELEGIDO-POR-LAS-ESTRELLAS",
     "r4": ""
   },
   {
