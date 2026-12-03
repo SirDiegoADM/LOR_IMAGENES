@@ -338,9 +338,9 @@
   {
     "id": "LISSANDRA",
     "nombre": "LISSANDRA",
-    "titulo": "",
-    "estilo": "",
-    "dificultad": "",
+    "titulo": "La Bruja de Hielo",
+    "estilo": "DEFENSIVO.webp",
+    "dificultad": "DIFICIL.webp",
     "consejos": ""
   },
   {
@@ -658,9 +658,9 @@
   {
     "id": "VLADIMIR",
     "nombre": "VLADIMIR",
-    "titulo": "",
-    "estilo": "",
-    "dificultad": "",
+    "titulo": "El Segador Carmesí",
+    "estilo": "AGRESIVO.webp",
+    "dificultad": "DIFICIL.webp",
     "consejos": ""
   },
   {
