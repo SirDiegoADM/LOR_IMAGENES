@@ -3312,6 +3312,13 @@
   },
   {
     "campeon": "CAITLYN",
+    "r1": "ANGEL-GUARDIAN",
+    "r2": "ORBE-DEL-GUARDIAN",
+    "r3": "ORBE-DEL-GUARDIAN",
+    "r4": ""
+  },
+  {
+    "campeon": "CAITLYN",
     "r1": "ESPIRITU-RESONANTE",
     "r2": "RIFLE-HEXTECH",
     "r3": "TOMOS-OCULTOS",
@@ -11449,6 +11456,48 @@
     "r1": "ESPADA-DEL-ACECHADOR",
     "r2": "EL-PLAN-DE-CONTINGENCIA-DEL-GRAN-GENERAL",
     "r3": "PERMAHIELO",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "IDOLO-DEL-VIGILANTE",
+    "r2": "TUMBA-CONGELADA",
+    "r3": "PLACA-DEL-CENTINELA",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "MAZO-DEL-DESTINO",
+    "r2": "FULGOR-ARDIENTE",
+    "r3": "TUMBA-CONGELADA",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "IDOLO-DEL-VIGILANTE",
+    "r2": "NUCLEO-HEX-PERFECTO",
+    "r3": "TUMBA-CONGELADA",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "DUPLICADOR-QUIMTECH",
+    "r2": "TUMBA-CONGELADA",
+    "r3": "PLACA-DEL-CENTINELA",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "TIJERAS-ESPECTRALES",
+    "r2": "CANON-DE-PROA-DEL-HERALDO-DE-LA-MUERTE",
+    "r3": "CANON-DE-PROA-DEL-HERALDO-DE-LA-MUERTE",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "LA-BESTIA-INTERIOR",
+    "r2": "MAZO-ACUMULADO",
+    "r3": "IDOLO-DEL-VIGILANTE",
     "r4": ""
   },
   {
@@ -20850,6 +20899,62 @@
     "r1": "NUCLEO-HEX-PERFECTO",
     "r2": "SINFONIA-DE-LA-TEJEHECHIZOS",
     "r3": "POLVORA-CARGADA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "TUMBA-CONGELADA",
+    "r2": "IDOLO-DEL-VIGILANTE",
+    "r3": "PLACA-DEL-CENTINELA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r2": "PLACA-DEL-CENTINELA",
+    "r3": "LA-BESTIA-INTERIOR",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "EXPERIMENTOS-CRUELES",
+    "r2": "TUMBA-CONGELADA",
+    "r3": "IDOLO-DEL-VIGILANTE",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "EXPERIMENTOS-CRUELES",
+    "r2": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r3": "PLACA-DEL-CENTINELA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "ARMOTAS",
+    "r2": "ESCUDO-NEGRO",
+    "r3": "PLACA-DEL-CENTINELA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "PLACA-DEL-CENTINELA",
+    "r2": "ELEGIDO-POR-LAS-ESTRELLAS",
+    "r3": "TUMBA-CONGELADA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "ELEGIDO-POR-LAS-ESTRELLAS",
+    "r2": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r3": "PLACA-DEL-CENTINELA",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "CAPARAZON-DEL-VACIO",
+    "r2": "RITMOS-DE-DESESPERANZA",
+    "r3": "PLACA-DEL-CENTINELA",
     "r4": ""
   },
   {
