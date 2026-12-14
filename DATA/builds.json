@@ -1842,6 +1842,13 @@
   },
   {
     "campeon": "ANNIE",
+    "r1": "ESPIRITU-RESONANTE",
+    "r2": "TRAICION-KINKOU",
+    "r3": "ELEGIDO-POR-LAS-ESTRELLAS",
+    "r4": ""
+  },
+  {
+    "campeon": "ANNIE",
     "r1": "CAPARAZON-DEL-VACIO",
     "r2": "ANGEL-GUARDIAN",
     "r3": "CUCHILLA-GIRATORIA",
@@ -2783,6 +2790,13 @@
     "r1": "LA-CORONA-DEL-REY-TROL",
     "r2": "HERENCIA-GUARDIA-DE-LA-CORONA",
     "r3": "EL-COLLAR-DEL-CAMALEON",
+    "r4": ""
+  },
+  {
+    "campeon": "AZIR",
+    "r1": "HACHA-CORTAMIEDOS",
+    "r2": "GEMA-ESTELAR",
+    "r3": "GEMA-ESTELAR",
     "r4": ""
   },
   {
@@ -5776,6 +5790,13 @@
   },
   {
     "campeon": "FIDDLESTICKS",
+    "r1": "EXPERIMENTOS-CRUELES",
+    "r2": "ESPANTAPAJAROS-INOFENSIVO",
+    "r3": "ESPIRITU-RESONANTE",
+    "r4": ""
+  },
+  {
+    "campeon": "FIDDLESTICKS",
     "r1": "EL-PRECIO-DE-LA-RETRIBUCION",
     "r2": "CONMOCION-Y-PAVOR",
     "r3": "DADOS-TRUCADOS",
@@ -6157,6 +6178,13 @@
     "r1": "LA-CORONA-DEL-REY-TROL",
     "r2": "FUERZA-DEL-VIENTO",
     "r3": "EL-COLLAR-DEL-CAMALEON",
+    "r4": ""
+  },
+  {
+    "campeon": "GAREN",
+    "r1": "TRAICION-KINKOU",
+    "r2": "GUANTELETES-ESTELARES",
+    "r3": "ORBE-LUMINOSO",
     "r4": ""
   },
   {
@@ -8996,6 +9024,13 @@
   },
   {
     "campeon": "JINX",
+    "r1": "MARCA-DE-LOS-KINDRED",
+    "r2": "LA-CARGA-DE-LA-BALA-PERDIDA",
+    "r3": "EL-PLAN-DE-CONTINGENCIA-DEL-GRAN-GENERAL",
+    "r4": ""
+  },
+  {
+    "campeon": "JINX",
     "r1": "DADOS-TRUCADOS",
     "r2": "ESPADA-DE-LA-TEMPESTAD",
     "r3": "LA-CARGA-DE-LA-BALA-PERDIDA",
@@ -9335,6 +9370,13 @@
     "r1": "EL-ESCONDITE-DEL-AZOTE",
     "r2": "LA-CARGA-DE-LA-BALA-PERDIDA",
     "r3": "CAPITULO-PERDIDO",
+    "r4": ""
+  },
+  {
+    "campeon": "KAISA",
+    "r1": "NUCLEO-HEX-PERFECTO",
+    "r2": "ABRAZO-DE-LA-REINA",
+    "r3": "FUERZA-DEL-VIENTO",
     "r4": ""
   },
   {
@@ -10077,6 +10119,13 @@
     "r1": "ESPADA-DEL-ACECHADOR",
     "r2": "ESPADA-DEL-ACECHADOR",
     "r3": "PERMAHIELO",
+    "r4": ""
+  },
+  {
+    "campeon": "KINDRED",
+    "r1": "MARCA-DE-LOS-KINDRED",
+    "r2": "LA-BESTIA-INTERIOR",
+    "r3": "MAZO-ACUMULADO",
     "r4": ""
   },
   {
@@ -10971,6 +11020,13 @@
   {
     "campeon": "LEONA",
     "r1": "FORTUNA-ENCONTRADA",
+    "r2": "FULGOR-ARDIENTE",
+    "r3": "DADOS-TRUCADOS",
+    "r4": ""
+  },
+  {
+    "campeon": "LEONA",
+    "r1": "FORTUNA-ENCONTRADA",
     "r2": "TRAICION-KINKOU",
     "r3": "NUCLEO-HEX-PERFECTO",
     "r4": ""
@@ -11484,6 +11540,48 @@
     "r1": "ESPADA-DEL-ACECHADOR",
     "r2": "EL-PLAN-DE-CONTINGENCIA-DEL-GRAN-GENERAL",
     "r3": "PERMAHIELO",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "ESPIRITU-RESONANTE",
+    "r2": "IDOLO-DEL-VIGILANTE",
+    "r3": "JURAMENTO-DE-LOS-GUARDIANES",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "RITMOS-DE-DESESPERANZA",
+    "r2": "ESPANTAPAJAROS-INOFENSIVO",
+    "r3": "PODER-RENOVADOR",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "TUMBA-CONGELADA",
+    "r2": "PLACA-DEL-CENTINELA",
+    "r3": "TIJERAS-ESPECTRALES",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "EJERCITO-DE-CUERVOS-DE-SWAIN",
+    "r2": "POLVORA-CARGADA",
+    "r3": "TOMOS-OCULTOS",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "TIJERAS-ESPECTRALES",
+    "r2": "TUMBA-CONGELADA",
+    "r3": "JURAMENTO-DE-LOS-GUARDIANES",
+    "r4": ""
+  },
+  {
+    "campeon": "LISSANDRA",
+    "r1": "PLACA-DEL-CENTINELA",
+    "r2": "NUCLEO-HEX-PERFECTO",
+    "r3": "DUPLICADOR-QUIMTECH",
     "r4": ""
   },
   {
@@ -13717,6 +13815,13 @@
     "r1": "LA-CORONA-DEL-REY-TROL",
     "r2": "EL-PLAN-DE-CONTINGENCIA-DEL-GRAN-GENERAL",
     "r3": "EL-COLLAR-DEL-CAMALEON",
+    "r4": ""
+  },
+  {
+    "campeon": "NASUS",
+    "r1": "DADOS-TRUCADOS",
+    "r2": "RITMOS-DE-DESESPERANZA",
+    "r3": "LA-BESTIA-INTERIOR",
     "r4": ""
   },
   {
@@ -17054,6 +17159,13 @@
   {
     "campeon": "SWAIN",
     "r1": "ANGEL-GUARDIAN",
+    "r2": "COSECHA-MALVADA",
+    "r3": "DUPLICADOR-QUIMTECH",
+    "r4": ""
+  },
+  {
+    "campeon": "SWAIN",
+    "r1": "ANGEL-GUARDIAN",
     "r2": "EL-ROMPEPUERTAS-DEL-CURADOR",
     "r3": "BATERIA-REVOLTOSA",
     "r4": ""
@@ -17609,6 +17721,13 @@
     "r1": "BACULO-DEL-ARCANGEL",
     "r2": "LA-HEBILLA-DEL-BERSERKER",
     "r3": "ARMADURA-DE-WARMOG",
+    "r4": ""
+  },
+  {
+    "campeon": "TALIYAH",
+    "r1": "TUMBA-CONGELADA",
+    "r2": "ESPADA-DE-LA-TEMPESTAD",
+    "r3": "SUJETAESPADAS-LAURENT",
     "r4": ""
   },
   {
@@ -18380,6 +18499,13 @@
     "r2": "ESPANTAPAJAROS-INOFENSIVO",
     "r3": "COSECHA-MALVADA",
     "r4": "PROLIFERACION-DE-HONGOS-RUNA"
+  },
+  {
+    "campeon": "THRESH",
+    "r1": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r2": "MARCA-DEL-SUCUBO",
+    "r3": "COSECHA-MALVADA",
+    "r4": ""
   },
   {
     "campeon": "THRESH",
@@ -19720,6 +19846,20 @@
   },
   {
     "campeon": "VEIGAR",
+    "r1": "TUMBA-CONGELADA",
+    "r2": "PODER-RENOVADOR",
+    "r3": "DUPLICADOR-QUIMTECH",
+    "r4": ""
+  },
+  {
+    "campeon": "VEIGAR",
+    "r1": "MAZO-ACUMULADO",
+    "r2": "LA-BESTIA-INTERIOR",
+    "r3": "ESPADA-DE-LA-TEMPESTAD",
+    "r4": ""
+  },
+  {
+    "campeon": "VEIGAR",
     "r1": "ARMOTAS",
     "r2": "ESCUDO-NEGRO",
     "r3": "DUPLICADOR-QUIMTECH",
@@ -20497,6 +20637,13 @@
   },
   {
     "campeon": "VIEGO",
+    "r1": "GUANTELETES-ESTELARES",
+    "r2": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r3": "ORBE-LUMINOSO",
+    "r4": ""
+  },
+  {
+    "campeon": "VIEGO",
     "r1": "ESPIRITU-DE-LOS-BUHRU",
     "r2": "APRENDIZ-DE-LAS-SOMBRAS",
     "r3": "FRAGMENTO-DE-ESTRELLA-CORROMPIDO",
@@ -21022,6 +21169,48 @@
   },
   {
     "campeon": "VLADIMIR",
+    "r1": "ELEGIDO-POR-LAS-ESTRELLAS",
+    "r2": "PLACA-DEL-CENTINELA",
+    "r3": "CAPARAZON-DEL-VACIO",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "DUPLICADOR-QUIMTECH",
+    "r2": "CAPARAZON-DEL-VACIO",
+    "r3": "LA-HEBILLA-DEL-BERSERKER",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "LA-BESTIA-INTERIOR",
+    "r2": "INVITACION-A-LA-CENA",
+    "r3": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "PLACA-DEL-CENTINELA",
+    "r2": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r3": "LA-CORONA-DEL-REY-TROL",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r2": "PLACA-DEL-CENTINELA",
+    "r3": "VELO-DE-LA-BANSHEE",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
+    "r1": "ORBE-LUMINOSO",
+    "r2": "PLACA-DEL-CENTINELA",
+    "r3": "GUANTELETES-ESTELARES",
+    "r4": ""
+  },
+  {
+    "campeon": "VLADIMIR",
     "r1": "APRENDIZ-DE-LAS-SOMBRAS",
     "r2": "FORTUNA-ENCONTRADA",
     "r3": "LA-BESTIA-INTERIOR",
@@ -21466,6 +21655,20 @@
     "r1": "EL-ROMPEPUERTAS-DEL-CURADOR",
     "r2": "EL-ROMPEPUERTAS-DEL-CURADOR",
     "r3": "PROTOTIPO-DE-PULSAR-Z",
+    "r4": ""
+  },
+  {
+    "campeon": "WARWICK",
+    "r1": "PLACA-DEL-CENTINELA",
+    "r2": "ELEGIDO-POR-LAS-ESTRELLAS",
+    "r3": "COSECHA-MALVADA",
+    "r4": ""
+  },
+  {
+    "campeon": "WARWICK",
+    "r1": "FUERZA-PETREA",
+    "r2": "SUJETAESPADAS-LAURENT",
+    "r3": "ORBE-LUMINOSO",
     "r4": ""
   },
   {
@@ -22640,6 +22843,13 @@
   {
     "campeon": "YUUMI",
     "r1": "APRENDIZ-DE-LAS-SOMBRAS",
+    "r2": "PAQUETE-COMPLETO",
+    "r3": "FUERZA-DEL-VIENTO",
+    "r4": ""
+  },
+  {
+    "campeon": "YUUMI",
+    "r1": "APRENDIZ-DE-LAS-SOMBRAS",
     "r2": "ESCUDO-NEGRO",
     "r3": "MARCA-DEL-SUCUBO",
     "r4": ""
@@ -22943,6 +23153,13 @@
     "r1": "FUERZA-DEL-VIENTO",
     "r2": "LA-HOJA-DE-LA-GRAN-DUELISTA",
     "r3": "FILO-DE-LA-TORMENTA",
+    "r4": ""
+  },
+  {
+    "campeon": "ZOE",
+    "r1": "EL-EQUILIBRADOR",
+    "r2": "CAOS-IMPROVISADO",
+    "r3": "BACULO-DEL-ARCANGEL",
     "r4": ""
   },
   {
